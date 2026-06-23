@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "username": "adina",
+      "password": "bdda355272ff397a89884a808bd1724aa90bfaf728d18410ee85a019cb847f34"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "3f6f8d31-49ad-48c8-b591-ff4ae79a689e",
+      "owner": "adina",
+      "title": "ceva",
+      "description": "trebuie facut",
+      "completed": true,
+      "createdAt": "2026-06-23T16:35:27.975Z"
+    },
+    {
+      "id": "006b728f-d099-4d23-81bc-80eeeb89fda7",
+      "owner": "adina",
+      "title": "altceva",
+      "description": "se va face",
+      "completed": false,
+      "createdAt": "2026-06-23T16:36:53.194Z"
+    }
+  ]
+}
